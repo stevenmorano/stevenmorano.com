@@ -1,6 +1,5 @@
 import Image from "next/image";
 import { siteContent } from "@/data/siteContent";
-import { ArrowUpRightIcon } from "./Icons";
 import SectionFrame from "./SectionFrame";
 import styles from "./Portfolio.module.css";
 
@@ -27,7 +26,7 @@ export default function About() {
           </div>
           <div className={styles.aboutPortraitCaption}>
             <span>Steven Morano</span>
-            <span>Rye Brook, New York</span>
+            <span>Westchester, New York</span>
           </div>
         </div>
 
@@ -43,19 +42,6 @@ export default function About() {
           <span className={styles.microLabel}>Origin</span>
           <h3>{about.origin.title}</h3>
           <p>{about.origin.description}</p>
-        </article>
-        <article>
-          <span className={styles.microLabel}>Community</span>
-          <h3>{about.community.title}</h3>
-          <p>{about.community.description}</p>
-          <a
-            href={about.community.href}
-            rel="noreferrer"
-            target="_blank"
-          >
-            Visit the community
-            <ArrowUpRightIcon />
-          </a>
         </article>
       </div>
 

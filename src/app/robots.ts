@@ -6,7 +6,7 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://stevenmorano.com/sitemap.xml",
-    host: "https://stevenmorano.com",
+    sitemap: "https://www.stevenmorano.com/sitemap.xml",
+    host: "https://www.stevenmorano.com",
   };
 }

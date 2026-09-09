@@ -3,8 +3,8 @@ import type { MetadataRoute } from "next";
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
-      url: "https://stevenmorano.com/",
-      lastModified: new Date("2026-07-29"),
+      url: "https://www.stevenmorano.com/",
+      lastModified: new Date("2026-09-09"),
       changeFrequency: "monthly",
       priority: 1,
     },

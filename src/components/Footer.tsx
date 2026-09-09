@@ -9,7 +9,7 @@ export default function Footer() {
           <span>Marketing operations / AI tools / Useful software</span>
         </div>
         <div>
-          <span>Rye Brook, New York</span>
+          <span>Westchester, New York</span>
           <span>© {new Date().getFullYear()}</span>
         </div>
       </div>

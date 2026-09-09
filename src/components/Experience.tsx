@@ -8,8 +8,8 @@ export default function Experience() {
       <div className={styles.sectionHeading}>
         <p className={styles.eyebrow}>Professional experience</p>
         <h2>
-          My background is in marketing.
-          <br /> Technology is how I work.
+          My background spans growth, marketing operations, ecommerce, and
+          digital acquisition.
         </h2>
         <p>
           I work best in roles where I can understand the strategy, improve the

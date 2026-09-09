@@ -6,20 +6,11 @@ import styles from "./Portfolio.module.css";
 type ProjectCardProps = {
   project: ProjectItem;
   number: string;
-  featured?: boolean;
 };
 
-function ProjectCard({
-  project,
-  number,
-  featured = false,
-}: ProjectCardProps) {
+function ProjectCard({ project, number }: ProjectCardProps) {
   return (
-    <article
-      className={
-        featured ? styles.featuredProject : styles.supportingProjectShell
-      }
-    >
+    <article className={styles.projectCard}>
       <div className={styles.projectTopline}>
         <span>{number}</span>
         <span>{project.status}</span>
@@ -69,34 +60,11 @@ export default function Projects() {
         </p>
       </div>
 
-      <div className={styles.featuredProjects}>
-        {siteContent.projects.featured.map((project, index) => (
+      <div className={styles.projectGrid}>
+        {siteContent.projects.map((project, index) => (
           <ProjectCard
-            featured
             key={project.title}
             number={`0${index + 1}`}
-            project={project}
-          />
-        ))}
-      </div>
-
-      <div className={styles.supportingHeader}>
-        <p className={styles.microLabel}>More experiments</p>
-        <a
-          href="https://github.com/stevenmorano"
-          rel="noreferrer"
-          target="_blank"
-        >
-          See everything on GitHub
-          <ArrowUpRightIcon />
-        </a>
-      </div>
-
-      <div className={styles.supportingProjects}>
-        {siteContent.projects.supporting.map((project, index) => (
-          <ProjectCard
-            key={project.title}
-            number={`0${index + 3}`}
             project={project}
           />
         ))}

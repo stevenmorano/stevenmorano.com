@@ -2,7 +2,7 @@
 
 ## Rendering model
 
-The site is a statically generated Next.js App Router page. All current page components are React Server Components, so the content and navigation do not depend on client hydration.
+The site is a statically generated Next.js App Router homepage. Current page components are React Server Components, so primary content and section navigation do not depend on client hydration.
 
 ```mermaid
 flowchart TD
@@ -23,60 +23,52 @@ flowchart TD
     Content --> Connect
 ```
 
-Ordinary anchor links provide reliable section navigation. On smaller screens, the fixed navigation becomes a compact numbered index that mirrors the numbered section rail.
+Ordinary anchor links provide section navigation. At smaller widths, the fixed desktop navigation becomes a compact numbered index that mirrors the section rail.
 
 ## Content model
 
 [`src/data/siteContent.ts`](../src/data/siteContent.ts) is the canonical source for:
 
-- Identity, location, availability, and positioning
-- Career evidence and capabilities
-- Work history
-- Featured and supporting projects
-- Personal story, interests, and community
+- Identity, Westchester location, availability, and hero introduction
+- Career evidence, capabilities, and work history
+- Six ordered projects with descriptions, repository URLs, and three badges each
+- Personal story and interests
 - Professional and secondary links
 
-Layout components should not introduce unsupported claims. Private projects can be described, but private source URLs and internal data must remain private.
+`Projects.tsx` renders the project array uniformly. There is no featured/supporting split. Layout components should not introduce unsupported claims or infer technologies from repository contents.
 
 ## Design system
 
-The aesthetic is "dark product studio":
+The visual language is a dark product studio:
 
-- Near-black page surfaces with restrained navy depth
+- Near-black surfaces with restrained navy depth
 - Cool blue and cyan signal accents
 - Geist for display and body text
 - JetBrains Mono for labels, status, and section navigation
-- Thin rules, numbered section rails, and precise concentric borders
-- A real portrait in the About section
-- Text-first project cards with no invented product imagery
+- Thin rules, numbered rails, and precise bordered cards
+- A real portrait in About and text-first project cards
 
-The numbered section rail is the visual through-line. It should remain coherent when sections are reordered or added.
+The responsive system lives in [`src/components/Portfolio.module.css`](../src/components/Portfolio.module.css):
 
-The responsive layout is defined in [`src/components/Portfolio.module.css`](../src/components/Portfolio.module.css). Major breakpoints are:
+- `1020px`: major desktop grids simplify and projects use two columns.
+- `820px`: desktop navigation becomes the numbered mobile/tablet index.
+- `680px`: projects and other layouts collapse to one column.
 
-- `1020px`: major desktop grids simplify.
-- `820px`: desktop navigation becomes the numbered index.
-- `680px`: layouts collapse to phone-sized single columns.
-
-Animations are CSS-only, limited to opacity and transform, and disabled when `prefers-reduced-motion` is enabled.
+Project cards therefore display in three columns on desktop, two on tablet, and one on phone. CSS-only motion is limited to opacity and transform and is disabled for `prefers-reduced-motion`.
 
 ## Assets
 
 - Portrait: `public/images/steven-morano.png`
 - Legacy project captures remain in `public/projects/` but are not rendered.
-- Project imagery should be added only when Steven supplies or approves an accurate screenshot.
+- Add project imagery only when Steven supplies or approves an accurate screenshot.
 
 ## SEO architecture
 
-[`src/app/layout.tsx`](../src/app/layout.tsx) defines:
+The canonical production origin is `https://www.stevenmorano.com/`.
 
-- Canonical URL
-- Descriptive title and summary
-- Open Graph and X/Twitter metadata
-- Index/follow directives
-- Author and publisher information
+[`src/app/layout.tsx`](../src/app/layout.tsx) defines the employer-facing page title and description, canonical URL, Open Graph and X/Twitter metadata, indexing directives, and author information.
 
-[`src/app/page.tsx`](../src/app/page.tsx) emits a Schema.org graph for `WebSite`, `ProfilePage`, and `Person`, including Steven's public professional profiles.
+[`src/app/page.tsx`](../src/app/page.tsx) emits a Schema.org graph for `WebSite`, `ProfilePage`, and `Person`. The profile description emphasizes growth, marketing operations, ecommerce, acquisition, CRM, automation, analytics, and AI-assisted technology; it does not primarily characterize Steven as a consultant.
 
 Static metadata routes provide:
 
@@ -86,23 +78,26 @@ Static metadata routes provide:
 - `/icon.svg`
 - `/opengraph-image`
 
-## Performance
+Canonical, robots, sitemap, author, and structured-data URLs use the same `www` HTTPS origin.
 
-- Static generation for every current route
-- No Framer Motion or icon-library runtime
-- Optimized local images through `next/image`
-- Self-hosted font files generated by `next/font` at build time
+## Performance and dependencies
+
+- Static generation for every route
+- No client-component boundary in the current homepage sections
+- Optimized local portrait through `next/image`
+- Self-hosted fonts generated by `next/font`
 - No forms, analytics SDKs, databases, or third-party embeds
-- Minimal animation and a reduced-motion fallback
+- No animation or icon-library runtime
 
 ## Validation requirements
 
-Every code change must pass:
+Every release must pass:
 
 ```bash
 npm run lint
-npx tsc --noEmit
+npx tsc --noEmit --pretty false
 npm run build
+git diff --check
 ```
 
-Responsive visual review should cover at least 390px, 768px, and a standard desktop viewport.
+Responsive review must cover at least 390px, about 768px, and a standard desktop viewport, including console output and horizontal overflow.

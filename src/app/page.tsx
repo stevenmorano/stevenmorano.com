@@ -13,37 +13,41 @@ const structuredData = {
   "@graph": [
     {
       "@type": "WebSite",
-      "@id": "https://stevenmorano.com/#website",
-      url: "https://stevenmorano.com/",
+      "@id": "https://www.stevenmorano.com/#website",
+      url: "https://www.stevenmorano.com/",
       name: "Steven Morano",
       description:
-        "The personal website of Steven Morano, a marketing operations leader who uses AI and software to build practical tools.",
+        "Marketing leader with 12+ years of experience across growth, marketing operations, ecommerce, paid acquisition, CRM, automation, analytics, and AI-assisted technology.",
       inLanguage: "en-US",
     },
     {
       "@type": "ProfilePage",
-      "@id": "https://stevenmorano.com/#profile",
-      url: "https://stevenmorano.com/",
-      name: "Steven Morano | Marketing Operations Leader",
+      "@id": "https://www.stevenmorano.com/#profile",
+      url: "https://www.stevenmorano.com/",
+      name: "Steven Morano | Growth Marketing, Marketing Operations & AI",
+      description:
+        "Marketing leader with 12+ years of experience across growth, marketing operations, ecommerce, paid acquisition, CRM, automation, analytics, and AI-assisted technology.",
       isPartOf: {
-        "@id": "https://stevenmorano.com/#website",
+        "@id": "https://www.stevenmorano.com/#website",
       },
       mainEntity: {
-        "@id": "https://stevenmorano.com/#person",
+        "@id": "https://www.stevenmorano.com/#person",
       },
       inLanguage: "en-US",
     },
     {
       "@type": "Person",
-      "@id": "https://stevenmorano.com/#person",
+      "@id": "https://www.stevenmorano.com/#person",
       name: "Steven Morano",
-      url: "https://stevenmorano.com/",
-      image: "https://stevenmorano.com/images/steven-morano.png",
+      url: "https://www.stevenmorano.com/",
+      image: "https://www.stevenmorano.com/images/steven-morano.png",
       email: `mailto:${siteContent.identity.email}`,
-      jobTitle: "Marketing Operations Leader",
+      jobTitle: "Growth Marketing & Marketing Operations Leader",
+      description:
+        "Marketing leader with 12+ years of experience across growth, marketing operations, ecommerce, paid acquisition, CRM, automation, analytics, and AI-assisted technology.",
       address: {
         "@type": "PostalAddress",
-        addressLocality: "Rye Brook",
+        addressLocality: "Westchester",
         addressRegion: "NY",
         addressCountry: "US",
       },
@@ -62,7 +66,6 @@ const structuredData = {
         "https://github.com/stevenmorano",
         "https://x.com/SteveMorano",
         "https://smart.stevenmorano.com/",
-        "https://www.skool.com/working-from-home-with-adhd-7671/",
       ],
     },
   ],

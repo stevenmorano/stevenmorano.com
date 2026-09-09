@@ -1,23 +1,22 @@
 # Steven Morano — Personal Website
 
-The source for [stevenmorano.com](https://stevenmorano.com), Steven Morano's personal reputation, career, and project portfolio.
+The source for [www.stevenmorano.com](https://www.stevenmorano.com/), Steven Morano's employer-facing professional portfolio.
 
-This is intentionally different from Smart Marketing Digital. The site presents Steven as a marketing operations leader with strong technical fluency and a growing body of AI-assisted software work. It is designed for recruiters, hiring managers, collaborators, professional contacts, and anyone searching for Steven by name.
+The site presents Steven as a growth and marketing-operations leader whose technical fluency, systems thinking, and AI-assisted product work complement more than 12 years of marketing experience. It is intentionally distinct from the consulting-focused Smart Marketing Digital site.
 
 ## Current status
 
-- The dark, technology-forward redesign is live on the production domain.
-- `main` is the production branch.
-- The live design release is commit `c8ca6de`.
-- Start with [`documents/NEXT_SESSION.md`](documents/NEXT_SESSION.md) before making the next round of changes.
+- `main` is the production branch and deploys through Vercel.
+- The homepage uses a dark, technology-forward product-studio design.
+- The September 2026 content release refreshes the professional positioning, experience copy, About narrative, featured projects, location, and SEO metadata.
+- Start with [`documents/NEXT_SESSION.md`](documents/NEXT_SESSION.md) before making another release.
 
 ## Positioning
 
-- Marketing leadership comes first.
-- AI, software, and rapid learning are meaningful differentiators.
-- Independent consulting is presented honestly as a small practice, not a large active agency.
-- Projects demonstrate judgment and adaptability without positioning Steven as a traditional software engineer.
-- The primary action is to explore Steven's work and professional profiles, not book a sales call.
+- Lead with growth, marketing operations, ecommerce, digital acquisition, and leadership.
+- Use technology and AI-assisted building as evidence of practical problem-solving, not as a claim that Steven is a traditional software engineer.
+- Present independent consulting accurately as a selective practice, not the site's primary purpose.
+- Keep calls to action focused on experience, projects, LinkedIn, GitHub, and email rather than a sales funnel.
 
 The complete strategy and content rules live in [`documents/PERSONAL_SITE_REDESIGN.md`](documents/PERSONAL_SITE_REDESIGN.md).
 
@@ -27,26 +26,26 @@ The complete strategy and content rules live in [`documents/PERSONAL_SITE_REDESI
 - React 19
 - TypeScript
 - CSS Modules and global CSS
-- `next/image` for optimized imagery
+- `next/image` for optimized local imagery
 - `next/font` with Geist and JetBrains Mono
 - Static metadata routes for robots, sitemap, manifest, icon, and Open Graph imagery
 
-The page is composed entirely of React Server Components. Navigation works with ordinary anchor links and does not require client-side state.
+The homepage is composed of React Server Components. Ordinary anchor links provide navigation without client-side state.
 
 ## Project structure
 
 ```text
 public/
   images/                  Portrait
-  projects/                Legacy project captures retained for reference
+  projects/                Legacy captures retained for reference
 src/
   app/
     layout.tsx             Fonts, global metadata, and page shell
     page.tsx               Homepage composition and JSON-LD
-    globals.css            Reset, design tokens, and global behavior
+    globals.css            Reset, tokens, and global behavior
     icon.svg               Site icon
     manifest.ts            Web app metadata
-    opengraph-image.tsx    Generated social sharing image
+    opengraph-image.tsx    Generated social-sharing image
     robots.ts              robots.txt
     sitemap.ts             sitemap.xml
   components/
@@ -54,26 +53,27 @@ src/
     Hero.tsx               Identity and positioning
     Proof.tsx              Career evidence
     Experience.tsx         Capabilities and professional history
-    Projects.tsx           Text-first featured and supporting builds
-    About.tsx              Portrait, personal story, technical origin, and community
-    Connect.tsx            Social, professional, and personal links
+    Projects.tsx           Six equal-status featured project cards
+    About.tsx              Portrait, personal story, and technical origin
+    Connect.tsx            Professional and secondary links
     Footer.tsx             Site footer
     Portfolio.module.css   Responsive dark product-studio design system
   data/
-    siteContent.ts         Central source for editable site content
+    siteContent.ts         Canonical editable content source
 ```
 
-## Editing content
+## Featured projects
 
-Most text, roles, metrics, project descriptions, and links are centralized in [`src/data/siteContent.ts`](src/data/siteContent.ts).
+The homepage presents exactly six projects, in this order:
 
-Before publishing changes:
+1. Field Atlas
+2. HomeKeep
+3. Threads Content Engine
+4. Floorplan Digitizer & CAD Engine
+5. CivicReceipt
+6. ChatGPT Bulk Delete
 
-- Keep every career metric defensible and connected to a real role.
-- Do not invent clients, testimonials, dashboards, or software capabilities.
-- Do not expose private repository URLs, hosting dashboards, or personal accounts.
-- Keep Home Management first and Mindful Eating second unless Steven changes that priority.
-- Preserve the distinction between this personal site and the sales-focused Smart Marketing Digital site.
+Project descriptions, repository links, and three badges per card are maintained in [`src/data/siteContent.ts`](src/data/siteContent.ts). Do not infer project claims from repository contents when Steven supplies approved copy.
 
 ## Local development
 
@@ -84,23 +84,24 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000).
 
-## Validation
+## Validation and publishing
 
 Run all checks before pushing:
 
 ```bash
 npm run lint
-npx tsc --noEmit
+npx tsc --noEmit --pretty false
 npm run build
+git diff --check
 ```
 
-The production build statically generates the homepage, Open Graph image, icon, manifest, robots file, and sitemap.
+Review the homepage at desktop, tablet, and phone widths, including browser-console output and horizontal overflow. Push `main`, verify the Vercel deployment, and confirm the public domain serves the intended title and content.
 
 ## Documentation
 
-- [`documents/NEXT_SESSION.md`](documents/NEXT_SESSION.md) — current handoff, decisions to preserve, known caveat, and recommended next work
-- [`documents/PERSONAL_SITE_REDESIGN.md`](documents/PERSONAL_SITE_REDESIGN.md) — positioning and design strategy
-- [`documents/ARCHITECTURE.md`](documents/ARCHITECTURE.md) — implementation architecture
-- [`documents/ANTIGRAVITY.md`](documents/ANTIGRAVITY.md) — visual and content guardrails
+- [`documents/NEXT_SESSION.md`](documents/NEXT_SESSION.md) — current handoff and publishing checklist
+- [`documents/PERSONAL_SITE_REDESIGN.md`](documents/PERSONAL_SITE_REDESIGN.md) — positioning, content, and design strategy
+- [`documents/ARCHITECTURE.md`](documents/ARCHITECTURE.md) — rendering, content, responsive, and SEO architecture
+- [`documents/ANTIGRAVITY.md`](documents/ANTIGRAVITY.md) — implementation guardrails
 - [`documents/ROADMAP.md`](documents/ROADMAP.md) — prioritized follow-up work
-- [`documents/SEO_AUDIT_2026-07-29.md`](documents/SEO_AUDIT_2026-07-29.md) — dated technical SEO baseline with a current-state note
+- [`documents/SEO_AUDIT_2026-07-29.md`](documents/SEO_AUDIT_2026-07-29.md) — historical audit with a September 2026 current-state addendum

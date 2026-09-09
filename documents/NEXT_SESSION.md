@@ -1,79 +1,41 @@
 # Next session handoff
 
-Last updated: July 30, 2026
+Last updated: September 9, 2026
 
-## Live state
+## Release state
 
-- Production site: [stevenmorano.com](https://stevenmorano.com)
+- Production site: [www.stevenmorano.com](https://www.stevenmorano.com/)
 - Repository: [github.com/stevenmorano/stevenmorano.com](https://github.com/stevenmorano/stevenmorano.com)
 - Production branch: `main`
-- Live design commit: `c8ca6de`
-- Vercel deployment completed successfully.
-- The public domain returned HTTP 200 with the title `Steven Morano | Marketing Operations & Technology`.
+- Hosting: Vercel
+- The September 2026 release is employer-facing and centers growth marketing, marketing operations, ecommerce, digital acquisition, and AI-assisted technology.
 
 ## Decisions to preserve
 
-1. This is Steven's personal reputation and career site, not the Smart Marketing Digital sales site.
-2. Marketing operations is the primary professional identity.
-3. AI, software, and app building are differentiators, not a claim that Steven is a traditional software engineer.
-4. Keep the dark modern technology direction: near-black, navy, blue, cyan, Geist, and JetBrains Mono.
-5. Do not restore the pale paper palette, orange accents, editorial serif fonts, or oversized editorial name treatment.
-6. The hero leads with Steven's work and point of view; the portrait belongs in the About section.
-7. Keep project cards text-first. Do not invent screenshots, features, status, evidence, or claims about what a project “proves.”
-8. Home Management is the first project and Mindful Eating is second.
-9. Calls to action lead to experience, projects, LinkedIn, GitHub, and email—not a booking funnel.
-10. Smart Marketing Digital, the ADHD community, Steve Labs, and the travel archive remain secondary destinations.
+1. This is Steven's professional portfolio and reputation site, not the Smart Marketing Digital sales site.
+2. Marketing is the primary identity; technology and software projects demonstrate how Steven solves problems.
+3. Do not position Steven as a traditional software engineer or imply a large consulting roster.
+4. Preserve the dark product-studio direction: near-black, navy, blue, cyan, Geist, and JetBrains Mono.
+5. Keep the portrait in the About section and project cards text-first.
+6. Keep exactly six equal-status projects in this order: Field Atlas, HomeKeep, Threads Content Engine, Floorplan Digitizer & CAD Engine, CivicReceipt, and ChatGPT Bulk Delete.
+7. Each project has exactly three approved badges. Do not infer or invent technologies.
+8. Keep the ADHD/community-building project off the homepage.
+9. Use `Westchester, New York` for broad public location references; retain more specific locations only when they are part of truthful job history.
+10. Keep `https://www.stevenmorano.com/` as the canonical production URL.
 
-## What changed in the live release
+## September 2026 release contents
 
-- Replaced the pale editorial treatment with a dark product-studio interface.
-- Switched typography to Geist and JetBrains Mono.
-- Shortened the copy and removed inflated, AI-sounding language.
-- Moved the portrait from the hero to the About section.
-- Removed project screenshots and the fabricated `ProjectVisuals` component.
-- Rewrote project descriptions conservatively.
-- Clarified that Threads Content Engine does not publish or schedule content.
-- Updated metadata, manifest, icon, and Open Graph artwork.
-- Updated Next.js and related configuration to 16.2.12 and ESLint to 9.39.5.
+- Removed repetition between the hero and Professional Experience heading.
+- Updated Smart Marketing Digital's current title and practice description.
+- Added the approved Autobrush context to the BASIS role.
+- Refined the hero introduction and About narrative.
+- Removed the ADHD/community-building homepage content and link without leaving an empty card.
+- Replaced the project section with six approved project cards, repository URLs, descriptions, and badge sets.
+- Updated general location references from Rye Brook to Westchester outside job history.
+- Repositioned title, description, Open Graph, X/Twitter, and structured data for employers.
+- Standardized canonical, sitemap, robots, author, and structured-data URLs on the `www` HTTPS origin.
 
-## Validation completed
-
-- `npm run lint`
-- `npx tsc --noEmit --pretty false`
-- `npm run build`
-- Desktop and mobile browser review
-- No horizontal overflow
-- No browser console errors
-- Zero project images, zero hero images, and one About portrait
-- Live title, headline, and project-image removal verified on the public domain
-
-## Known dependency caveat
-
-As of July 30, 2026, `npm audit` reports 12 high-severity findings involving transitive dependencies in `brace-expansion`, `postcss`, and `sharp`. Direct dependency versions are valid, and Next.js 16.2.12 was the latest stable version checked during this release. The proposed force fixes would introduce breaking or incompatible dependency changes.
-
-Do not run `npm audit fix --force`. Recheck the audit when newer stable releases are available and review any upgrade normally.
-
-## Recommended next session
-
-1. Read the live homepage together and mark any sentence that does not sound like Steven.
-2. Verify the five public project descriptions against their repositories or current README files.
-3. Write short, current descriptions for the private Home Management and Mindful Eating projects.
-4. Decide whether Insurance Lead Machine should remain omitted.
-5. Decide whether to create a concise downloadable public resume.
-6. Connect Google Search Console and Bing Webmaster Tools, submit the sitemap, and request homepage indexing.
-7. Check the live Open Graph preview on LinkedIn and X.
-8. Only then consider project detail pages, occasional writing, approved screenshots, or additional interactions.
-
-## Files to open first
-
-- `src/data/siteContent.ts`
-- `src/components/Projects.tsx`
-- `src/components/About.tsx`
-- `src/components/Portfolio.module.css`
-- `src/app/layout.tsx`
-- `documents/ROADMAP.md`
-
-## Safe publishing checklist
+## Required validation
 
 ```bash
 npm run lint
@@ -82,4 +44,27 @@ npm run build
 git diff --check
 ```
 
-Then commit and push `main`, verify the Vercel deployment, and confirm the public domain serves the intended version.
+Also review the homepage at 390px, about 768px, and desktop width. Confirm no horizontal overflow, no browser-console errors, exactly six project cards in a 1/2/3-column grid, working repository links, and the intended metadata in rendered HTML.
+
+## Dependency caveat
+
+The July 2026 handoff recorded 12 high-severity transitive audit findings involving `brace-expansion`, `postcss`, and `sharp`. Do not run `npm audit fix --force`; re-evaluate against current stable releases and review breaking changes normally.
+
+## Recommended next work
+
+1. Submit `https://www.stevenmorano.com/sitemap.xml` in Google Search Console and Bing Webmaster Tools.
+2. Request recrawling after the employer-facing metadata release.
+3. Validate the live structured data and social-sharing preview.
+4. Consider a concise, truthful downloadable public resume.
+5. Add screenshots or case studies only when Steven supplies or approves accurate evidence.
+6. Keep GitHub, LinkedIn, and other owned profiles aligned with the current positioning and canonical URL.
+
+## Files to open first
+
+- `src/data/siteContent.ts`
+- `src/components/Projects.tsx`
+- `src/components/About.tsx`
+- `src/components/Portfolio.module.css`
+- `src/app/layout.tsx`
+- `src/app/page.tsx`
+- `documents/ROADMAP.md`

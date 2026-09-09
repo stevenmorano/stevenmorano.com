@@ -14,16 +14,19 @@ const jetBrainsMono = JetBrains_Mono({
   display: "swap",
 });
 
-const title = "Steven Morano | Marketing Operations & Technology";
+const canonicalUrl = "https://www.stevenmorano.com/";
+const title = "Steven Morano | Growth Marketing, Marketing Operations & AI";
 const description =
-  "Steven Morano is a New York marketing operations leader who uses AI and software to build practical tools, improve systems, and test new ideas.";
+  "Marketing leader with 12+ years of experience across growth, marketing operations, ecommerce, paid acquisition, CRM, automation, analytics, and AI-assisted technology.";
+const socialDescription =
+  "Marketing leader with 12+ years across growth, marketing operations, ecommerce, digital acquisition, CRM, automation, and AI-assisted technology.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://stevenmorano.com"),
+  metadataBase: new URL(canonicalUrl),
   title,
   description,
   applicationName: "Steven Morano",
-  authors: [{ name: "Steven Morano", url: "https://stevenmorano.com" }],
+  authors: [{ name: "Steven Morano", url: canonicalUrl }],
   creator: "Steven Morano",
   publisher: "Steven Morano",
   category: "portfolio",
@@ -36,18 +39,18 @@ export const metadata: Metadata = {
     "marketing automation",
     "CRM strategy",
     "paid media",
-    "Rye Brook New York",
+    "Westchester New York",
     "Westchester marketing",
   ],
   alternates: {
-    canonical: "/",
+    canonical: canonicalUrl,
   },
   openGraph: {
     type: "profile",
     locale: "en_US",
-    url: "/",
+    url: canonicalUrl,
     title,
-    description,
+    description: socialDescription,
     siteName: "Steven Morano",
     firstName: "Steven",
     lastName: "Morano",
@@ -55,7 +58,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title,
-    description,
+    description: socialDescription,
     creator: "@SteveMorano",
   },
   robots: {

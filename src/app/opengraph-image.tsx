@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const alt =
-  "Steven Morano — Marketing operations and technology";
+  "Steven Morano — Growth marketing, marketing operations, and AI";
 export const size = {
   width: 1200,
   height: 630,
@@ -56,7 +56,7 @@ export default function OpenGraphImage() {
             }}
           >
             <span>Steven Morano</span>
-            <span>Rye Brook · New York</span>
+            <span>Westchester · New York</span>
           </div>
           <div
             style={{

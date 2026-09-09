@@ -1,3 +1,3 @@
-# Developer Reference
+# Developer reference
 
-For all project commands, folder maps, and visual design rules, refer directly to the customized **[ANTIGRAVITY.md](file:///D:/AntigravityWorkspaces/stevenmoranocom/ANTIGRAVITY.md)** guide.
+Use [`ANTIGRAVITY.md`](ANTIGRAVITY.md) for project commands and implementation guardrails. Use [`documents/NEXT_SESSION.md`](documents/NEXT_SESSION.md) for the current release state and [`documents/ARCHITECTURE.md`](documents/ARCHITECTURE.md) for the implementation map.

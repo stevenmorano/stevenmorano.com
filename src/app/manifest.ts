@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: "Steven Morano",
     short_name: "Steven Morano",
     description:
-      "The personal site of marketing operations leader Steven Morano.",
+      "Marketing leader with 12+ years of experience across growth, marketing operations, ecommerce, paid acquisition, CRM, automation, analytics, and AI-assisted technology.",
     start_url: "/",
     display: "standalone",
     background_color: "#05070b",

@@ -2,67 +2,66 @@
 
 ## Current state
 
-The July 2026 redesign and dark visual refinement are implemented and live:
+The employer-facing September 2026 homepage release includes:
 
-- [x] Repositioned the site from a consulting funnel to a personal reputation and career hub.
-- [x] Established a dark, modern, technology-forward visual system.
-- [x] Put marketing operations and leadership before AI/software work.
-- [x] Added defensible career outcomes and a concise professional timeline.
-- [x] Featured Home Management first and Mindful Eating second.
-- [x] Replaced inaccurate project imagery with factual text-first project cards.
-- [x] Added LinkedIn, GitHub, X, email, Smart Marketing Digital, the ADHD community, Steve Labs, and the travel archive.
-- [x] Removed booking-focused calls to action and unsupported dashboard-style claims.
-- [x] Added canonical metadata, structured data, sitemap, robots, manifest, site icon, and a generated Open Graph image.
-- [x] Verified responsive layouts at phone, tablet, and desktop sizes.
-- [x] Passed ESLint, TypeScript, and the production Next.js build.
-- [x] Deployed the approved build to `stevenmorano.com`.
-- [x] Verified the canonical HTTPS domain returns the current title and homepage.
+- [x] Growth, marketing operations, ecommerce, and digital acquisition as the primary professional story.
+- [x] Technology, systems thinking, and AI-assisted building as supporting differentiators.
+- [x] A dark, responsive product-studio visual system.
+- [x] Defensible career outcomes and concise professional experience.
+- [x] Updated Smart Marketing Digital and BASIS descriptions aligned with Steven's resumes.
+- [x] Six approved text-first project cards in a balanced 3/2/1 responsive grid.
+- [x] Exact project descriptions, repository URLs, and three approved badges per project.
+- [x] Removal of the ADHD/community-building homepage content and related link.
+- [x] Westchester used for general public location references outside job history.
+- [x] Employer-facing title, descriptions, structured data, and social metadata.
+- [x] Canonical, sitemap, and robots URLs standardized on `https://www.stevenmorano.com/`.
 
 ## Near-term follow-up
 
-### 1. Search indexing
+### Search indexing
 
 - [ ] Add the site to Google Search Console and Bing Webmaster Tools.
-- [ ] Submit `/sitemap.xml`.
-- [ ] Request indexing for the homepage after launch.
-- [ ] Validate the live structured data and social preview image.
+- [ ] Submit `https://www.stevenmorano.com/sitemap.xml`.
+- [ ] Request indexing after the September metadata release.
+- [ ] Validate live structured data and the social-sharing image.
+- [ ] Monitor whether indexed snippets replace the old consulting-oriented language.
 
-### 2. Public résumé
+### Public resume
 
-- [ ] Create a truthful one- or two-page public résumé derived from the master résumé.
-- [ ] Decide whether the public résumé should be downloadable from this site.
-- [ ] Keep the master résumé private.
+- [ ] Create a truthful one- or two-page public resume derived from the master resume.
+- [ ] Decide whether it should be downloadable from the site.
+- [ ] Keep the master resume private.
 
-### 3. Stronger project evidence
+### Stronger project evidence
 
-- [ ] Review every public project description against its repository or Steven's current description.
-- [ ] Add project screenshots only when Steven supplies or approves images that accurately represent the current product.
-- [ ] Add a publishable Mindful Eating project page or repository when appropriate.
-- [ ] Add short case-study pages only when there is enough real context, process, and evidence to justify them.
-- [ ] Keep private repositories private while describing the product problem and Steven's role.
+- [ ] Add screenshots only when Steven supplies or approves accurate current images.
+- [ ] Add concise case-study pages only when enough real context, process, and evidence exists.
+- [ ] Recheck project descriptions and links when projects materially change.
+- [ ] Keep the homepage curated to six projects unless Steven explicitly revises the scope.
 
-### 4. Career proof
+### Career proof
 
 - [ ] Add one or two verified recommendations or testimonials with permission.
-- [ ] Add company names, role dates, and outcomes only when they match the résumé and LinkedIn.
+- [ ] Keep company names, role dates, and outcomes aligned with the resume and LinkedIn.
 - [ ] Review the availability line whenever Steven's job status changes.
 
-### 5. Reputation maintenance
+### Reputation maintenance
 
-- [ ] Refresh project priorities and descriptions quarterly.
-- [ ] Keep GitHub repository descriptions and profile biography consistent with this site.
-- [ ] Keep LinkedIn's headline, About section, dates, and domain link aligned.
-- [ ] Publish occasional useful material on marketing operations, practical AI, and problem-solving to build name-search authority over time.
+- [ ] Review project order, descriptions, and badges quarterly.
+- [ ] Keep GitHub repository descriptions and profile biography consistent with the site.
+- [ ] Keep LinkedIn's headline, About section, dates, and canonical domain link aligned.
+- [ ] Publish occasional first-hand material about marketing operations, practical AI, and systems problem-solving when useful.
 
-### 6. Dependency maintenance
+### Dependency maintenance
 
-- [ ] Recheck `npm audit` after future stable Next.js, ESLint, PostCSS, and Sharp releases.
-- [ ] Do not run `npm audit fix --force`; the current proposed force fixes introduce breaking or incompatible dependency changes.
+- [ ] Recheck `npm audit` against future stable Next.js, ESLint, PostCSS, and Sharp releases.
+- [ ] Do not run `npm audit fix --force`; review breaking or incompatible changes deliberately.
 
 ## Explicit non-goals
 
 - Do not add a booking funnel to the personal homepage.
 - Do not duplicate the Smart Marketing Digital sales site.
-- Do not add fictional counters, sample performance dashboards, or invented clients.
-- Do not turn the homepage into an exhaustive résumé or a full Steve Labs catalog.
-- Do not promise Google rankings; improve the signals and monitor the result.
+- Do not restore the removed ADHD/community project without an explicit decision.
+- Do not add fictional counters, dashboards, clients, testimonials, or technologies.
+- Do not turn the homepage into an exhaustive resume or repository catalog.
+- Do not promise rankings; improve measurable signals and monitor results.
