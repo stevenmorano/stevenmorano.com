@@ -47,7 +47,7 @@ export const siteContent = {
     headline: "Marketing is my career. Technology is how I work.",
     introduction:
       "I have spent more than a decade across growth, marketing operations, ecommerce, and digital strategy. I also use AI to build apps, test ideas, and turn practical problems into working tools.",
-    signature: "Marketing operations / AI tools / Useful software",
+    signature: "Growth strategy / Marketing operations / AI & technology",
     email: "steven@stevenmorano.com",
     portrait: "/images/steven-morano.png",
   },
@@ -96,7 +96,7 @@ export const siteContent = {
       number: "03",
       title: "AI and software",
       description:
-        "I use AI to research, prototype, automate repetitive work, and build small tools. I am not a traditional developer, but I am very comfortable learning software.",
+        "I use AI to research, prototype, automate repetitive work, and build practical tools that solve real problems.",
     },
   ] satisfies Capability[],
   experience: [
@@ -200,7 +200,7 @@ export const siteContent = {
     lead:
       "I have always been the person people call when technology stops cooperating.",
     paragraphs: [
-      "I am not an IT professional or a traditional software developer, but I have always been unusually comfortable learning technology and figuring out how systems work. If something breaks, I want to know why. If a program is confusing, I keep working with it until it makes sense.",
+      "I have always been unusually comfortable learning technology and figuring out how systems work. If something breaks, I want to know why. If a program is confusing, I keep working with it until it makes sense.",
       "That habit has followed me through design engineering, digital marketing, ecommerce, paid media, CRM work, automation, and now AI-assisted software.",
       "What interests me most is the problem-solving side of technology: understanding how something works, finding the friction, and figuring out a better way to do it. That same instinct shows up in how I approach marketing, systems, and the software projects I build.",
     ],

@@ -52,7 +52,7 @@ export default function Projects() {
     <SectionFrame id="projects" label="Things I build" number="03">
       <div className={styles.sectionHeading}>
         <p className={styles.eyebrow}>Selected projects</p>
-        <h2>Ideas I am turning into working software.</h2>
+        <h2>Products and tools I build to solve real problems.</h2>
         <p>
           I am a marketer, not a traditional software engineer. I build because
           I like figuring out how things work, and AI has made it possible for
