@@ -105,3 +105,8 @@ Review the homepage at desktop, tablet, and phone widths, including browser-cons
 - [`documents/ANTIGRAVITY.md`](documents/ANTIGRAVITY.md) — implementation guardrails
 - [`documents/ROADMAP.md`](documents/ROADMAP.md) — prioritized follow-up work
 - [`documents/SEO_AUDIT_2026-07-29.md`](documents/SEO_AUDIT_2026-07-29.md) — historical audit with a September 2026 current-state addendum
+
+## Project handoff
+
+- [Project status](PROJECT_STATUS.md) records the current milestone, verification, and first next step.
+- [Project instructions](AGENTS.md) apply to Codex and Antigravity.
