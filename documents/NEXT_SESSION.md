@@ -34,6 +34,7 @@ Last updated: September 9, 2026
 - Updated general location references from Rye Brook to Westchester outside job history.
 - Repositioned title, description, Open Graph, X/Twitter, and structured data for employers.
 - Standardized canonical, sitemap, robots, author, and structured-data URLs on the `www` HTTPS origin.
+- Completed the final copy refinement: updated the hero signature, AI-and-software capability description, Projects heading, and About opening paragraph while retaining the Projects disclaimer.
 
 ## Required validation
 

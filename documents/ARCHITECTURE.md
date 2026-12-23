@@ -2,102 +2,32 @@
 
 ## Rendering model
 
-The site is a statically generated Next.js App Router homepage. Current page components are React Server Components, so primary content and section navigation do not depend on client hydration.
+The site is a statically generated Next.js 16 App Router portfolio with three route layers:
 
-```mermaid
-flowchart TD
-    Layout["layout.tsx\nfonts + metadata"] --> Page["page.tsx\nhomepage + JSON-LD"]
-    Page --> Navigation
-    Page --> Hero
-    Page --> Proof
-    Page --> Experience
-    Page --> Projects
-    Page --> About
-    Page --> Connect
-    Page --> Footer
-    Content["siteContent.ts"] --> Hero
-    Content --> Proof
-    Content --> Experience
-    Content --> Projects
-    Content --> About
-    Content --> Connect
-```
+- `/` (`src/app/page.tsx`): Employer-facing homepage with Hero, Career Scope (`Proof`), Professional Experience (`Experience`), curated 6-item Featured Portfolio (`Projects`), `About`, and `Connect`.
+- `/portfolio` (`src/app/portfolio/page.tsx`): Dedicated visual portfolio with client-side type/category filtering (`PortfolioCatalog.tsx`) and an Aggregated Technology Showcase.
+- `/portfolio/[slug]` (`src/app/portfolio/[slug]/page.tsx`): Statically generated (`generateStaticParams`, `dynamicParams = false`) detail pages with per-item `generateMetadata`, structured Problem / Solution / Contribution sections, verified technical breakdowns (distinguishing application stack from development tools), screenshots, and reduced-motion-safe video demos (`ReducedMotionVideo.tsx`).
 
-Ordinary anchor links provide section navigation. At smaller widths, the fixed desktop navigation becomes a compact numbered index that mirrors the section rail.
+Client boundaries are kept minimal (`Navigation.tsx`, `PortfolioCatalog.tsx`, `ReducedMotionVideo.tsx`); all primary content and metadata remain server-rendered and statically built.
 
 ## Content model
 
-[`src/data/siteContent.ts`](../src/data/siteContent.ts) is the canonical source for:
+- [`src/data/siteContent.ts`](../src/data/siteContent.ts): Identity, target career areas, verified career scope metrics, multi-position work history (including Bolt Technology Corp. / Teledyne Marine), About narrative, and profile links.
+- [`src/data/portfolio.ts`](../src/data/portfolio.ts): Reusable typed portfolio catalog supporting both independent software/AI projects (`kind: "project"`) and professional case studies (`kind: "case-study"`), multi-category tagging, optional repo/live URLs, verified technical breakdowns, and the aggregated technology showcase.
 
-- Identity, Westchester location, availability, and hero introduction
-- Career evidence, capabilities, and work history
-- Six ordered projects with descriptions, repository URLs, and three badges each
-- Personal story and interests
-- Professional and secondary links
+## Design system & accessibility
 
-`Projects.tsx` renders the project array uniformly. There is no featured/supporting split. Layout components should not introduce unsupported claims or infer technologies from repository contents.
-
-## Design system
-
-The visual language is a dark product studio:
-
-- Near-black surfaces with restrained navy depth
-- Cool blue and cyan signal accents
-- Geist for display and body text
-- JetBrains Mono for labels, status, and section navigation
-- Thin rules, numbered rails, and precise bordered cards
-- A real portrait in About and text-first project cards
-
-The responsive system lives in [`src/components/Portfolio.module.css`](../src/components/Portfolio.module.css):
-
-- `1020px`: major desktop grids simplify and projects use two columns.
-- `820px`: desktop navigation becomes the numbered mobile/tablet index.
-- `680px`: projects and other layouts collapse to one column.
-
-Project cards therefore display in three columns on desktop, two on tablet, and one on phone. CSS-only motion is limited to opacity and transform and is disabled for `prefers-reduced-motion`.
+- Dark product-studio palette in [`src/app/globals.css`](../src/app/globals.css) and [`src/components/Portfolio.module.css`](../src/components/Portfolio.module.css) with WCAG AA-compliant contrast (`--text-faint: #8796ab`).
+- Geist display/body typography and JetBrains Mono interface labels.
+- Responsive breakpoints at `1020px`, `820px` (labeled mobile navigation menu), and `680px`.
+- Respects `prefers-reduced-motion` across CSS transitions and embedded `<video>` demos.
 
 ## Assets
 
 - Portrait: `public/images/steven-morano.png`
-- Legacy project captures remain in `public/projects/` but are not rendered.
-- Add project imagery only when Steven supplies or approves an accurate screenshot.
+- Visual portfolio media: `public/portfolio/<slug>/*.webp` (and selective `.webm` demos), captured from local apps using sanitized/synthetic demo data or truthful architecture diagrams for private/case-study entries.
 
 ## SEO architecture
 
-The canonical production origin is `https://www.stevenmorano.com/`.
-
-[`src/app/layout.tsx`](../src/app/layout.tsx) defines the employer-facing page title and description, canonical URL, Open Graph and X/Twitter metadata, indexing directives, and author information.
-
-[`src/app/page.tsx`](../src/app/page.tsx) emits a Schema.org graph for `WebSite`, `ProfilePage`, and `Person`. The profile description emphasizes growth, marketing operations, ecommerce, acquisition, CRM, automation, analytics, and AI-assisted technology; it does not primarily characterize Steven as a consultant.
-
-Static metadata routes provide:
-
-- `/robots.txt`
-- `/sitemap.xml`
-- `/manifest.webmanifest`
-- `/icon.svg`
-- `/opengraph-image`
-
-Canonical, robots, sitemap, author, and structured-data URLs use the same `www` HTTPS origin.
-
-## Performance and dependencies
-
-- Static generation for every route
-- No client-component boundary in the current homepage sections
-- Optimized local portrait through `next/image`
-- Self-hosted fonts generated by `next/font`
-- No forms, analytics SDKs, databases, or third-party embeds
-- No animation or icon-library runtime
-
-## Validation requirements
-
-Every release must pass:
-
-```bash
-npm run lint
-npx tsc --noEmit --pretty false
-npm run build
-git diff --check
-```
-
-Responsive review must cover at least 390px, about 768px, and a standard desktop viewport, including console output and horizontal overflow.
+- Canonical production origin: `https://www.stevenmorano.com/`.
+- `src/app/layout.tsx`, `src/app/page.tsx`, `src/app/portfolio/page.tsx`, `src/app/portfolio/[slug]/page.tsx`, `src/app/sitemap.ts`, `src/app/robots.ts`, `src/app/manifest.ts`, and `src/app/opengraph-image.tsx` all align on `10+ years` positioning and the canonical `www` origin.

@@ -1,73 +1,50 @@
-import { siteContent, type ProjectItem } from "@/data/siteContent";
-import { ArrowUpRightIcon } from "./Icons";
+import Link from "next/link";
+import { getFeaturedPortfolioItems, portfolioItems } from "@/data/portfolio";
+import { ArrowRightIcon } from "./Icons";
+import PortfolioCard from "./PortfolioCard";
 import SectionFrame from "./SectionFrame";
 import styles from "./Portfolio.module.css";
 
-type ProjectCardProps = {
-  project: ProjectItem;
-  number: string;
-};
-
-function ProjectCard({ project, number }: ProjectCardProps) {
-  return (
-    <article className={styles.projectCard}>
-      <div className={styles.projectTopline}>
-        <span>{number}</span>
-        <span>{project.status}</span>
-      </div>
-
-      <div className={styles.projectText}>
-        <p className={styles.projectEyebrow}>{project.eyebrow}</p>
-        <h3>{project.title}</h3>
-        <p>{project.description}</p>
-
-        <div className={styles.projectTags}>
-          {project.tags.map((tag) => (
-            <span key={tag}>{tag}</span>
-          ))}
-        </div>
-
-        {project.href ? (
-          <a
-            className={styles.projectLink}
-            href={project.href}
-            rel="noreferrer"
-            target="_blank"
-          >
-            View repository
-            <span>
-              <ArrowUpRightIcon />
-            </span>
-          </a>
-        ) : (
-          <span className={styles.privateProjectNote}>Private repository</span>
-        )}
-      </div>
-    </article>
-  );
-}
-
 export default function Projects() {
+  const featured = getFeaturedPortfolioItems();
+  const totalCount = portfolioItems.length;
+
   return (
-    <SectionFrame id="projects" label="Things I build" number="03">
+    <SectionFrame id="projects" label="Portfolio" number="03">
       <div className={styles.sectionHeading}>
-        <p className={styles.eyebrow}>Selected projects</p>
-        <h2>Products and tools I build to solve real problems.</h2>
+        <p className={styles.eyebrow}>Featured portfolio</p>
+        <h2>Systems, AI-assisted applications, and marketing case studies.</h2>
         <p>
-          I am a marketer, not a traditional software engineer. I build because
-          I like figuring out how things work, and AI has made it possible for
-          me to turn more of my ideas into real tools.
+          A curated selection of independent software tools and real marketing
+          operations work. Each entry breaks down the problem, architecture, and
+          technologies involved.
         </p>
       </div>
 
       <div className={styles.projectGrid}>
-        {siteContent.projects.map((project, index) => (
-          <ProjectCard
-            key={project.title}
-            number={`0${index + 1}`}
-            project={project}
+        {featured.map((item, index) => (
+          <PortfolioCard
+            indexLabel={`0${index + 1}`}
+            item={item}
+            key={item.slug}
           />
         ))}
+      </div>
+
+      <div className={styles.portfolioCtaBar}>
+        <div>
+          <p className={styles.microLabel}>Full portfolio &amp; technology stack</p>
+          <p className={styles.portfolioCtaText}>
+            Explore all {totalCount} projects and professional case studies with
+            category filters, screenshots, and technical breakdowns.
+          </p>
+        </div>
+        <Link className={styles.primaryButton} href="/portfolio">
+          <span>View full portfolio</span>
+          <span className={styles.buttonIcon}>
+            <ArrowRightIcon />
+          </span>
+        </Link>
       </div>
     </SectionFrame>
   );

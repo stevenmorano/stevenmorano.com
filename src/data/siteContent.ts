@@ -15,21 +15,20 @@ export type Capability = {
   description: string;
 };
 
-export type ExperienceItem = {
-  company: string;
+export type ExperiencePosition = {
   role: string;
   period: string;
   summary: string;
-  highlight?: string;
 };
 
-export type ProjectItem = {
-  title: string;
-  eyebrow: string;
-  status: string;
-  description: string;
-  tags: string[];
-  href?: string;
+export type ExperienceItem = {
+  company: string;
+  companyNote?: string;
+  period: string;
+  role?: string;
+  summary?: string;
+  positions?: ExperiencePosition[];
+  highlight?: string;
 };
 
 export type ProfileLink = {
@@ -43,171 +42,159 @@ export const siteContent = {
   identity: {
     name: "Steven Morano",
     location: "Westchester, New York",
-    availability: "Open to remote and hybrid marketing roles",
+    availability: "Seeking full-time remote & hybrid roles in marketing operations, MarTech & applied AI",
     headline: "Marketing is my career. Technology is how I work.",
     introduction:
-      "I have spent more than a decade across growth, marketing operations, ecommerce, and digital strategy. I also use AI to build apps, test ideas, and turn practical problems into working tools.",
-    signature: "Growth strategy / Marketing operations / AI & technology",
+      "I bring 10+ years of marketing experience across growth strategy, marketing operations, CRM, automation, and ecommerce—backed by an engineering foundation and hands-on AI-assisted application development.",
+    signature:
+      "Marketing operations / CRM & automation / Applied AI / Growth & ecommerce",
     email: "steven@stevenmorano.com",
     portrait: "/images/steven-morano.png",
   },
+  targetAreas: [
+    "Marketing operations & MarTech",
+    "CRM & automation",
+    "Applied AI & business technology",
+    "Growth strategy",
+    "Ecommerce & digital commerce",
+    "Product operations",
+    "Business systems & process improvement",
+  ],
   navigation: [
-    { label: "Experience", href: "#experience" },
-    { label: "Projects", href: "#projects" },
-    { label: "About", href: "#about" },
-    { label: "Connect", href: "#connect" },
+    { label: "Experience", href: "/#experience" },
+    { label: "Portfolio", href: "/portfolio" },
+    { label: "About", href: "/#about" },
+    { label: "Connect", href: "/#connect" },
   ] satisfies NavigationItem[],
   proof: [
     {
-      value: "12+",
+      value: "10+",
       label: "Years in marketing",
-      context: "Operations, growth, paid acquisition, ecommerce, and lifecycle.",
+      context:
+        "Marketing operations, growth strategy, paid acquisition, CRM, automation, and ecommerce.",
     },
     {
       value: "$6M",
-      label: "Annual media responsibility",
-      context: "Managed across ecommerce and consumer-product accounts.",
+      label: "Annual ad spend managed",
+      context:
+        "Paid media responsibility across ecommerce and consumer-product accounts at Basis.",
     },
     {
-      value: "75%",
-      label: "Lead growth",
-      context: "Delivered through stronger funnels, messaging, and follow-up.",
+      value: "$100K–$300K",
+      label: "Monthly ad spend",
+      context:
+        "Managed alongside custom GoHighLevel CRM, funnels, and sales workflows at Above Ave.",
     },
     {
-      value: "150%",
-      label: "Enrollment growth",
-      context: "Created by improving the full acquisition journey.",
+      value: "~10",
+      label: "Team members led",
+      context:
+        "Oversaw video production, appointment setting, funnel development, and ad operations.",
     },
   ] satisfies ProofPoint[],
   capabilities: [
     {
       number: "01",
-      title: "Marketing operations",
+      title: "Marketing operations & MarTech",
       description:
-        "CRM, lifecycle email, lead flow, reporting, automation, and the day-to-day systems that keep marketing and sales organized.",
+        "CRM architecture, GoHighLevel systems built from scratch, email and SMS automation, lead routing, appointment scheduling, and operational workflows that align marketing with sales.",
     },
     {
       number: "02",
-      title: "Growth and acquisition",
+      title: "Growth, paid media & ecommerce",
       description:
-        "Paid media, funnels, landing pages, ecommerce, creative testing, and figuring out where the budget is actually working.",
+        "Direct-response acquisition anchored in Meta advertising, funnel strategy, creative direction, Shopify storefront operations, and full-funnel conversion systems.",
     },
     {
       number: "03",
-      title: "AI and software",
+      title: "Applied AI & business systems",
       description:
-        "I use AI to research, prototype, automate repetitive work, and build practical tools that solve real problems.",
+        "Systems thinking grounded in design engineering, paired with practical AI-assisted software development to prototype workflows, automate operations, and build working tools.",
     },
   ] satisfies Capability[],
   experience: [
     {
       company: "Smart Marketing Digital",
-      role: "Marketing Operations & Growth Consultant",
-      period: "2024 - Present",
+      period: "January 2024 – Present",
+      role: "Independent Marketing & Technology Consultant",
       summary:
-        "An independent consulting practice for select client engagements involving marketing strategy, CRM, automation, websites, paid acquisition, and analytics. It also gives me a practical environment for testing new AI-assisted workflows.",
+        "Project-based consulting alongside independent technology projects, AI-assisted application development, and continuous technical skill-building. Paid client engagements focus on marketing operations, CRM, automation, websites, and analytics, kept distinct from the independent software projects in my portfolio.",
     },
     {
       company: "Above Ave",
+      period: "January 2022 – December 2023",
       role: "Director of Marketing Operations",
-      period: "2022 - 2023",
       summary:
-        "Led strategy and operations for an online education and consulting company, connecting paid media, lifecycle campaigns, CRM systems, webinars, content, and sales follow-up into a more accountable growth engine.",
+        "Led marketing operations and growth execution for an online education and consulting business, overseeing approximately 10 team members across video production, appointment setting, funnel development, and advertising operations while managing $100K–$300K in monthly advertising spend.",
       highlight:
-        "75% more leads, 150% more enrollments, 100% revenue growth, and a 50% shorter sales cycle.",
+        "Built GoHighLevel systems from scratch, connecting CRM integration, email and SMS automation, lead routing, appointment scheduling, and sales workflows.",
     },
     {
       company: "Soul Ahimsa",
+      period: "January 2020 – January 2022",
       role: "Founder, Ecommerce & Digital Marketing",
-      period: "2020 - 2022",
       summary:
-        "Built and operated a direct-to-consumer brand from the storefront outward: positioning, Shopify, acquisition, photography, creative, email, customer communication, inventory, and fulfillment.",
+        "Founded and operated a direct-to-consumer brand end to end—owning brand positioning, Shopify storefront operations, digital acquisition, product photography, creative, lifecycle email, customer communication, inventory, and fulfillment.",
     },
     {
-      company: "BASIS",
-      role: "Senior Media Buyer",
-      period: "2017 - 2019",
-      summary:
-        "Worked across multiple ecommerce brands before focusing heavily on Autobrush during its early growth phase. Managed multichannel acquisition across Google, Meta, YouTube, Amazon, TikTok, Pinterest, and other platforms for ecommerce and consumer brands.",
+      company: "Basis",
+      period: "June 2017 – December 2019",
+      positions: [
+        {
+          role: "Senior Media Buyer",
+          period: "December 2018 – December 2019",
+          summary:
+            "Promoted to lead high-volume acquisition across ecommerce and consumer brands, with Meta advertising as primary paid media focus alongside supporting channel testing. Focused heavily on Autobrush during its early growth phase while directing creative iteration and managing virtual assistants.",
+        },
+        {
+          role: "Business Development & Media Buyer",
+          period: "June 2017 – December 2018",
+          summary:
+            "Combined client acquisition with hands-on direct-response media buying across ecommerce accounts, building campaign structures, testing creative angles, and scaling paid social spend.",
+        },
+      ],
       highlight:
-        "Up to $6M in annual media responsibility, 30% higher marketing ROI, and 50% growth in qualified leads.",
+        "Managed up to $6M in annual advertising spend, with primary expertise in Meta advertising, early-phase Autobrush ecommerce growth, virtual assistant management, and creative direction.",
     },
     {
-      company: "Digital Chair",
-      role: "Digital Marketing & Sales",
-      period: "2014 - 2016",
+      company: "Digital Chair Inc.",
+      period: "May 2014 – December 2016",
+      positions: [
+        {
+          role: "Digital Marketing / Sales",
+          period: "May 2015 – December 2016",
+          summary:
+            "Worked directly with small and local businesses on paid search, SEO, content, social media, and lead generation—translating business goals into practical digital marketing plans.",
+        },
+        {
+          role: "Web Developer",
+          period: "May 2014 – April 2015",
+          summary:
+            "Built and maintained client websites, connecting front-end implementation directly to marketing structure, usability, and lead capture.",
+        },
+      ],
+    },
+    {
+      company: "Bolt Technology Corp.",
+      companyNote: "Subsequently became part of Teledyne Marine",
+      period: "April 2007 – September 2012",
+      role: "Design Engineer",
       summary:
-        "Helped local and small businesses improve paid search, SEO, content, websites, social media, lead generation, and the connection between marketing recommendations and client goals.",
+        "My technical foundation. Designed mechanical components and engineering documentation for marine seismic equipment, collaborating closely across engineering, manufacturing, and business leadership. That structured, root-cause approach to complex systems still shapes how I diagnose marketing and operational problems today.",
     },
   ] satisfies ExperienceItem[],
-  projects: [
-    {
-      title: "Field Atlas",
-      eyebrow: "Mapping application",
-      status: "Public repository",
-      description:
-        "A mapping application that lets users anchor historic, illustrated, trail, and other image-based maps to modern geography, then use live GPS directly on them. Includes landmark-based alignment, warped map comparison, offline storage, cloud sync, sharing, and public map discovery.",
-      tags: ["GEOSPATIAL", "PRODUCT DESIGN", "TYPESCRIPT"],
-      href: "https://github.com/stevenmorano/field-atlas",
-    },
-    {
-      title: "HomeKeep",
-      eyebrow: "Home management",
-      status: "Public repository",
-      description:
-        "A home-management operating system for tracking major home systems, maintenance history, service records, contractors, and important property information. Built around a visual home-health dashboard with multi-property support, asset inventories, maintenance tracking, reminders, and secure user accounts.",
-      tags: ["HOME OPERATIONS", "WORKFLOW SYSTEMS", "NEXT.JS"],
-      href: "https://github.com/stevenmorano/home-management-app",
-    },
-    {
-      title: "Threads Content Engine",
-      eyebrow: "Marketing + AI",
-      status: "Public repository",
-      description:
-        "An AI-assisted research and content workflow for Threads that discovers and organizes public posts, analyzes selected sources with OpenAI, generates original drafts, checks similarity, and routes content through a manual review and approval process.",
-      tags: ["MARKETING AI", "CONTENT WORKFLOW", "THREADS API"],
-      href: "https://github.com/stevenmorano/threads-content-engine",
-    },
-    {
-      title: "Floorplan Digitizer & CAD Engine",
-      eyebrow: "Browser-native CAD",
-      status: "Public repository",
-      description:
-        "A browser-based floorplan tool that turns uploaded plans into editable layouts. Users can calibrate real-world scale, manually draw and resize walls and rooms, or use Gemini vision models to automatically trace floorplans into editable vector room blocks.",
-      tags: ["COMPUTER VISION", "BROWSER CAD", "GEMINI"],
-      href: "https://github.com/stevenmorano/floorplan-digitizer",
-    },
-    {
-      title: "CivicReceipt",
-      eyebrow: "Tax transparency",
-      status: "Public repository",
-      description:
-        "A local tax-transparency tool that turns complex municipal and school budget data into an easier visual explanation of where property-tax dollars go. It combines source-backed public data, household-specific calculations, plain-language explanations, and links back to official records.",
-      tags: ["DATA TRANSPARENCY", "VISUALIZATION", "JAVASCRIPT"],
-      href: "https://github.com/stevenmorano/where-taxes-go",
-    },
-    {
-      title: "ChatGPT Bulk Delete",
-      eyebrow: "Chrome extension",
-      status: "Public repository",
-      description:
-        "A local-first Chrome extension for searching, filtering, organizing, and bulk-deleting large ChatGPT conversation histories. It adds advanced sorting and filtering, safely processes deletions sequentially, and keeps synced conversation metadata stored locally in the browser.",
-      tags: ["BROWSER AUTOMATION", "LOCAL-FIRST", "CHROME EXTENSION"],
-      href: "https://github.com/stevenmorano/ce-chatgpt-bulk-delete",
-    },
-  ] satisfies ProjectItem[],
   about: {
     lead:
       "I have always been the person people call when technology stops cooperating.",
     paragraphs: [
-      "I have always been unusually comfortable learning technology and figuring out how systems work. If something breaks, I want to know why. If a program is confusing, I keep working with it until it makes sense.",
-      "That habit has followed me through design engineering, digital marketing, ecommerce, paid media, CRM work, automation, and now AI-assisted software.",
-      "What interests me most is the problem-solving side of technology: understanding how something works, finding the friction, and figuring out a better way to do it. That same instinct shows up in how I approach marketing, systems, and the software projects I build.",
+      "I have always been unusually comfortable learning unfamiliar technology and figuring out how systems work. If a process breaks, I want to trace the root cause. If a tool is confusing, I keep working with it until it makes sense.",
+      "That instinct started in design engineering and carried straight into 10+ years of digital marketing, ecommerce, Meta paid acquisition, CRM architecture, marketing automation, and now AI-assisted application development.",
+      "What interests me most is the systems and problem-solving side of marketing and technology: finding operational friction, connecting tools cleanly, and building practical workflows that teams can actually rely on.",
     ],
     origin: {
       title: "An engineering foundation",
       description:
-        "Before marketing, I was a design engineer at Bolt Technology. The job put me between engineering, manufacturing, software, IT, and business leadership. It is older experience, but it explains how I approach problems.",
+        "Before moving into marketing, I spent more than five years as a Design Engineer at Bolt Technology Corp. (which subsequently became part of Teledyne Marine). Engineering trained me to think in systems, verify details carefully, and work cleanly across technical and non-technical teams.",
     },
     interests: [
       "World travel",
@@ -231,7 +218,7 @@ export const siteContent = {
       },
       {
         label: "GitHub",
-        description: "The public projects I am building",
+        description: "Selected public repositories and experiments",
         href: "https://github.com/stevenmorano",
         external: true,
       },
@@ -256,7 +243,7 @@ export const siteContent = {
       },
       {
         label: "Steve Labs",
-        description: "A separate home for more experimental technology work",
+        description: "Experimental creative coding and physics sandboxes",
         href: "https://github.com/stevenmorano/steve-labs-1",
         external: true,
       },

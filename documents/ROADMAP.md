@@ -15,6 +15,7 @@ The employer-facing September 2026 homepage release includes:
 - [x] Westchester used for general public location references outside job history.
 - [x] Employer-facing title, descriptions, structured data, and social metadata.
 - [x] Canonical, sitemap, and robots URLs standardized on `https://www.stevenmorano.com/`.
+- [x] Final copy refinement completed for the hero signature, AI-and-software capability, Projects heading, and About opening paragraph.
 
 ## Near-term follow-up
 

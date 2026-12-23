@@ -4,22 +4,23 @@ import styles from "./Portfolio.module.css";
 
 export default function Experience() {
   return (
-    <SectionFrame id="experience" label="The work" number="02">
+    <SectionFrame id="experience" label="Experience" number="02">
       <div className={styles.sectionHeading}>
         <p className={styles.eyebrow}>Professional experience</p>
         <h2>
-          My background spans growth, marketing operations, ecommerce, and
-          digital acquisition.
+          10+ years across marketing operations, growth, ecommerce, and an
+          engineering foundation.
         </h2>
         <p>
-          I work best in roles where I can understand the strategy, improve the
-          systems behind it, and still stay close to the actual work.
+          I work best in full-time roles where I can connect strategy, CRM and
+          automation architecture, paid acquisition, and hands-on technical
+          problem-solving.
         </p>
       </div>
 
       <div className={styles.careerLayout}>
         <aside className={styles.capabilities}>
-          <p className={styles.microLabel}>What I bring</p>
+          <p className={styles.microLabel}>Core strengths</p>
           {siteContent.capabilities.map((capability) => (
             <article className={styles.capability} key={capability.number}>
               <span>{capability.number}</span>
@@ -36,11 +37,38 @@ export default function Experience() {
             <article className={styles.experienceItem} key={experience.company}>
               <div className={styles.experienceMeta}>
                 <span>{experience.period}</span>
-                <span>{experience.company}</span>
+                <span className={styles.experienceCompany}>
+                  {experience.company}
+                </span>
+                {experience.companyNote ? (
+                  <span className={styles.experienceCompanyNote}>
+                    {experience.companyNote}
+                  </span>
+                ) : null}
               </div>
+
               <div className={styles.experienceBody}>
-                <h3>{experience.role}</h3>
-                <p>{experience.summary}</p>
+                {experience.positions ? (
+                  <div className={styles.positionList}>
+                    {experience.positions.map((pos) => (
+                      <div className={styles.positionItem} key={pos.role}>
+                        <div className={styles.positionHeader}>
+                          <h3>{pos.role}</h3>
+                          <span className={styles.positionPeriod}>
+                            {pos.period}
+                          </span>
+                        </div>
+                        <p>{pos.summary}</p>
+                      </div>
+                    ))}
+                  </div>
+                ) : (
+                  <>
+                    <h3>{experience.role}</h3>
+                    {experience.summary ? <p>{experience.summary}</p> : null}
+                  </>
+                )}
+
                 {experience.highlight ? (
                   <p className={styles.experienceHighlight}>
                     {experience.highlight}
@@ -49,14 +77,6 @@ export default function Experience() {
               </div>
             </article>
           ))}
-
-          <article className={styles.originNote}>
-            <span>Earlier foundation</span>
-            <p>
-              Before marketing, I studied design engineering and worked as a
-              design engineer at Bolt Technology.
-            </p>
-          </article>
         </div>
       </div>
     </SectionFrame>

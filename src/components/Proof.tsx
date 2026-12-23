@@ -4,14 +4,15 @@ import styles from "./Portfolio.module.css";
 
 export default function Proof() {
   return (
-    <SectionFrame id="proof" label="Evidence" number="01">
+    <SectionFrame id="proof" label="Career scope" number="01">
       <div className={styles.proofShell}>
         <div className={styles.proofPanel}>
           <div className={styles.proofIntro}>
-            <p className={styles.eyebrow}>A few numbers</p>
-            <h2>Results from my marketing career.</h2>
+            <p className={styles.eyebrow}>Verified career scope</p>
+            <h2>Experience grounded in budgets, teams, and systems.</h2>
             <p>
-              These figures come from the full-time roles listed below.
+              Figures below reflect responsibilities from the full-time roles
+              documented in my work history.
             </p>
           </div>
 

@@ -17,16 +17,16 @@ const structuredData = {
       url: "https://www.stevenmorano.com/",
       name: "Steven Morano",
       description:
-        "Marketing leader with 12+ years of experience across growth, marketing operations, ecommerce, paid acquisition, CRM, automation, analytics, and AI-assisted technology.",
+        "Marketing and technology professional with 10+ years of experience across marketing operations, CRM, automation, Meta paid media, ecommerce, business systems, and AI-assisted application development.",
       inLanguage: "en-US",
     },
     {
       "@type": "ProfilePage",
       "@id": "https://www.stevenmorano.com/#profile",
       url: "https://www.stevenmorano.com/",
-      name: "Steven Morano | Growth Marketing, Marketing Operations & AI",
+      name: "Steven Morano | Marketing Operations, MarTech & Applied AI",
       description:
-        "Marketing leader with 12+ years of experience across growth, marketing operations, ecommerce, paid acquisition, CRM, automation, analytics, and AI-assisted technology.",
+        "Marketing and technology professional with 10+ years of experience across marketing operations, CRM, automation, Meta paid media, ecommerce, business systems, and AI-assisted application development.",
       isPartOf: {
         "@id": "https://www.stevenmorano.com/#website",
       },
@@ -42,9 +42,9 @@ const structuredData = {
       url: "https://www.stevenmorano.com/",
       image: "https://www.stevenmorano.com/images/steven-morano.png",
       email: `mailto:${siteContent.identity.email}`,
-      jobTitle: "Growth Marketing & Marketing Operations Leader",
+      jobTitle: "Marketing Operations, MarTech & Applied AI Professional",
       description:
-        "Marketing leader with 12+ years of experience across growth, marketing operations, ecommerce, paid acquisition, CRM, automation, analytics, and AI-assisted technology.",
+        "Marketing and technology professional with 10+ years of experience across marketing operations, CRM, automation, Meta paid media, ecommerce, business systems, and AI-assisted application development.",
       address: {
         "@type": "PostalAddress",
         addressLocality: "Westchester",
@@ -53,13 +53,15 @@ const structuredData = {
       },
       knowsAbout: [
         "Marketing operations",
+        "MarTech",
+        "CRM and GoHighLevel automation",
         "Marketing strategy",
-        "Customer relationship management",
-        "Marketing automation",
-        "Paid media",
-        "Ecommerce",
-        "Artificial intelligence",
-        "AI-assisted product development",
+        "Meta advertising",
+        "Ecommerce and Shopify operations",
+        "Product operations",
+        "Business systems and process improvement",
+        "Applied artificial intelligence",
+        "AI-assisted application development",
       ],
       sameAs: [
         "https://www.linkedin.com/in/stevenmorano/",

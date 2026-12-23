@@ -15,11 +15,11 @@ const jetBrainsMono = JetBrains_Mono({
 });
 
 const canonicalUrl = "https://www.stevenmorano.com/";
-const title = "Steven Morano | Growth Marketing, Marketing Operations & AI";
+const title = "Steven Morano | Marketing Operations, MarTech & Applied AI";
 const description =
-  "Marketing leader with 12+ years of experience across growth, marketing operations, ecommerce, paid acquisition, CRM, automation, analytics, and AI-assisted technology.";
+  "Marketing and technology professional with 10+ years of experience across marketing operations, CRM, automation, Meta paid media, ecommerce, business systems, and AI-assisted application development.";
 const socialDescription =
-  "Marketing leader with 12+ years across growth, marketing operations, ecommerce, digital acquisition, CRM, automation, and AI-assisted technology.";
+  "10+ years across marketing operations, CRM, automation, growth strategy, ecommerce, and applied AI—backed by an engineering foundation.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(canonicalUrl),

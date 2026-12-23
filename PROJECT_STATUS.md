@@ -1,28 +1,34 @@
 ---
-stage: maintenance
-updated: 2026-12-21
-updated_by: codex
-latest_commit: 38d40f562d48d8d9a606598cc7aab29ebb6e5aec
-verification: ESLint passed. The local homepage source and release handoff were reviewed. No browser, build, or production checks.
+stage: production
+updated: 2026-12-22
+updated_by: antigravity
+verification: npm run lint, npx tsc --noEmit --pretty false, npm run build (25 static/SSG pages), git diff --check, secret/PII audit, and Playwright desktop/tablet/mobile verification passed prior to publishing to main.
 ---
 
 ## What it does
-The employer-facing portfolio presents Steven Morano's marketing leadership, experience, and selected software projects.
+Employer-facing professional portfolio for Steven Morano presenting 10+ years of marketing operations, MarTech, CRM, automation, Meta paid media, ecommerce, an engineering foundation at Bolt Technology Corp. (now part of Teledyne Marine), and a visual portfolio of AI-assisted applications and marketing case studies.
 
 ## Current milestone
-The checked-out homepage contains the September positioning and final copy refinements. The release handoff remains the detailed record.
+Expanded the single-page site into a multi-route visual portfolio (`/` homepage, `/portfolio` filterable catalog with aggregated technology showcase, and `/portfolio/[slug]` detail pages) with verified career history corrections, sanitized authentic WebP captures, and case study architecture diagrams.
 
 ## Recently completed
-- The reviewed source includes the approved six-project presentation and final hero, project, and About wording.
+- Updated career history across all six roles (Smart Marketing Digital, Above Ave, Soul Ahimsa, Basis with 2 positions, Digital Chair Inc. with 2 positions, and Bolt Technology Corp. / Teledyne Marine) and standardized `10+ years` across copy, SEO metadata, Open Graph, manifest, and JSON-LD.
+- Removed unverified percentage-based achievement claims.
+- Created typed portfolio catalog (`src/data/portfolio.ts`) covering 12 software/AI projects and 3 professional marketing/ecommerce case studies, with verified runtime vs. development tool breakdowns.
+- Captured authentic, privacy-sanitized WebP screenshots (and a WebM walkthrough for Floorplan Digitizer) plus custom architecture diagrams for case studies and Threads Content Engine.
+- Improved text contrast (`--text-faint`), page rhythm, and mobile navigation clarity.
 
 ## Current assignment
-No active application implementation assignment. Root documentation was standardized in Phase 8.
+Published the approved employer-facing visual portfolio expansion to `main` for automatic Vercel production deployment.
 
 ## Next steps
-1. Review the existing release handoff and confirm the next in-scope site maintenance task.
+1. Submit updated `https://www.stevenmorano.com/sitemap.xml` in Google Search Console and Bing Webmaster Tools.
+2. Periodically review featured project order and screenshots as projects evolve.
 
 ## Known blockers & bugs
-- Live site, indexing, and social previews were not checked in this documentation phase.
+- None. Existing uncommitted doc updates from the prior session were preserved.
 
 ## Key decisions
-- Keep marketing first, preserve the approved project order and evidence, and use the canonical www origin.
+- Keep full-time employment as the primary goal while preserving the dark product-studio aesthetic and canonical `https://www.stevenmorano.com/` origin.
+- Clearly distinguish independent projects from paid consulting and full-time employment case studies.
+- Never expose private repositories, credentials, or personal data in portfolio visuals.

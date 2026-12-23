@@ -8,7 +8,7 @@ The site presents Steven as a growth and marketing-operations leader whose techn
 
 - `main` is the production branch and deploys through Vercel.
 - The homepage uses a dark, technology-forward product-studio design.
-- The September 2026 content release refreshes the professional positioning, experience copy, About narrative, featured projects, location, and SEO metadata.
+- The September 2026 content release refreshes the professional positioning, experience copy, About narrative, featured projects, location, SEO metadata, and final homepage wording.
 - Start with [`documents/NEXT_SESSION.md`](documents/NEXT_SESSION.md) before making another release.
 
 ## Positioning

@@ -43,6 +43,7 @@ After a short visit, a reader should understand that Steven:
 
 - Exact-name identity and the headline “Marketing is my career. Technology is how I work.”
 - A concise introduction covering growth, marketing operations, ecommerce, digital strategy, and practical AI-assisted building.
+- Final supporting copy uses “Growth strategy / Marketing operations / AI & technology” and keeps the software-background disclaimer in the Projects section.
 - A restrained availability label and direct paths to experience and projects.
 
 ### Career evidence and experience
