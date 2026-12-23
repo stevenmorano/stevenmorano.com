@@ -512,6 +512,7 @@ export const portfolioItems: readonly PortfolioItem[] = [
       "Designed the information architecture, data verification pipeline, calculation scripts, plain-language taxonomy, and editorial UI.",
     categories: ["data-visualization", "product-development"],
     status: "Prototype",
+    accessNote: "Public repository · Prototype (screenshots captured from local run)",
     coverImage: {
       src: "/portfolio/civicreceipt/cover.webp",
       alt: "CivicReceipt homepage asking Where does my money go with Rye Brook and Port Chester selector",
@@ -529,7 +530,6 @@ export const portfolioItems: readonly PortfolioItem[] = [
       },
     ],
     repoUrl: "https://github.com/stevenmorano/where-taxes-go",
-    liveDemoUrl: "https://where-taxes-go.vercel.app",
     featured: false,
     technical: {
       languagesAndFrameworks: ["Vanilla JavaScript (ES Modules)", "HTML5", "CSS3", "Node.js"],
